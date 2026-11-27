@@ -1,0 +1,284 @@
+$primary-green: #23755b;
+$primary-green-dark: #18533f;
+$ink: #222222;
+$muted: #555555;
+$white: #ffffff;
+$soft-background: #f7f3f3;
+$card-radius: 0.5rem;
+
+body {
+  margin: 0;
+  color: $ink;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: $white;
+}
+
+.site-header {
+  background: rgba($white, 0.96);
+  border-bottom: 1px solid rgba($ink, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.navbar {
+  padding-block: 0.75rem;
+}
+
+.brand {
+  color: $ink;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+
+  span {
+    color: $primary-green;
+  }
+}
+
+.eyebrow,
+.hero-subhead a {
+  color: $primary-green;
+}
+
+.nav-links {
+  gap: 0.25rem;
+
+  .nav-link {
+    color: $muted;
+    font-weight: 500;
+
+    &:hover,
+    &:focus {
+      color: $primary-green;
+    }
+  }
+}
+
+.section-wrap {
+  max-width: 960px;
+  margin-inline: auto;
+  padding-block: 4.5rem;
+}
+
+.hero {
+  min-height: 430px;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba($primary-green, 0.12),
+      transparent 50rem
+    ),
+    $white;
+
+  .row {
+    min-height: 430px;
+  }
+}
+
+.hero-copy {
+  max-width: 640px;
+}
+
+.hero-subhead {
+  margin: 0.5rem 0 1rem;
+  color: $muted;
+  font-size: 18px;
+  font-weight: 700;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.eyebrow {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-weight: 750;
+}
+
+.intro,
+.section-copy {
+  max-width: 650px;
+  color: $muted;
+}
+
+.profile-photo {
+  width: 220px;
+  height: 220px;
+  border: 8px solid $white;
+  border-radius: 50%;
+  box-shadow: 0 18px 45px rgba($ink, 0.16);
+  object-fit: cover;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.button,
+.connect-links a {
+  display: inline-block;
+  border-radius: $card-radius;
+  background: $primary-green;
+  color: $white;
+  text-decoration: none;
+  transition: 180ms ease;
+}
+
+.button {
+  padding: 0.75rem 1.1rem;
+  box-shadow: 0 8px 20px rgba($primary-green, 0.18);
+}
+
+.button,
+.connect-links a {
+  &:hover,
+  &:focus {
+    background: $primary-green-dark;
+    color: $white;
+    transform: translateY(-2px);
+  }
+}
+
+.text-link {
+  align-self: center;
+  color: $ink;
+  text-decoration: none;
+
+  &:hover {
+    color: $primary-green;
+  }
+}
+
+.content-section {
+  scroll-margin-top: 6rem;
+}
+
+.soft-section {
+  background: $soft-background;
+}
+
+.feature-grid {
+  margin-top: 1.5rem;
+
+  .card {
+    border: 0;
+    border-radius: $card-radius;
+    box-shadow: 0 10px 30px rgba($ink, 0.07);
+    transition: 180ms ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 38px rgba($ink, 0.12);
+    }
+  }
+
+  h3 {
+    color: $ink;
+  }
+
+  p {
+    color: $muted;
+  }
+}
+
+.interest-image {
+  height: 190px;
+  border-radius: $card-radius $card-radius 0 0;
+  object-fit: cover;
+}
+
+.stack-list,
+.connect-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stack-list li {
+  border: 1px solid $primary-green;
+  background: transparent;
+  color: $primary-green-dark;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.contact-section {
+  min-height: 260px;
+  align-items: center;
+  display: flex;
+}
+
+.connect-links a {
+  padding: 0.65rem 0.9rem;
+}
+
+.site-footer {
+  border-top: 1px solid rgba($ink, 0.12);
+  background: $white;
+  padding-block: 1.25rem;
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: $ink;
+    text-decoration: none;
+
+    &:hover {
+      color: $primary-green;
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-wrap {
+    padding-block: 3.25rem;
+  }
+
+  .hero,
+  .hero .row {
+    min-height: auto;
+  }
+
+  .hero {
+    padding-block: 3.5rem;
+  }
+
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .nav-links {
+    padding-top: 0.5rem;
+  }
+
+  .site-footer .container {
+    gap: 1rem;
+  }
+}
